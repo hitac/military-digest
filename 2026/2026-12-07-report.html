@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-07 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-07.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-07</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/" target="_blank">Army’s Panama jungle school trains soldiers to operate in South America and beyond</a></div><div class="art-meta"><span>Defense One</span><span>📅 2026年12月7日 17:15 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 米陸軍のパナマのジャングル学校が、中南米およびその他の地域での活動に向けた兵士の訓練を実施していることについて。</li>
+<li><strong>背景・文脈</strong>: Western Hemisphere Command（西半球軍管区／※文脈によりU.S. Southern Command等を指す）が、麻薬カルテル対策のミッションに特化した新たな軍事演習の模索を進めている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - パナマの過酷なジャングル環境における特殊なサバイバルおよび戦闘訓練の実施。</p>
+<p>  - 従来の国家間紛争への備えに加え、麻薬カルテルをはじめとする非正規脅威（Transnational Criminal Organizations）への対処能力の向上。</p>
+<p>  - 中南米地域における米国のプレゼンス強化と、同盟国・パートナー国との連携深化。</p>
+<ul>
+<li><strong>軍事・地政学的意義</strong>: 麻薬カルテルなどの非国家主体が地域の不安定化要因となる中、米国が中南米における治安維持および不法ネットワーク対策へ軍事リソースを適応させ、影響力を維持しようとする戦略を示唆している。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/" data-title="Army’s Panama jungle school trains soldiers to operate in South America and beyo" data-src="Defense One" data-date="2026-12-07"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/" target="_blank">Belgium set to receive LNG from Russian shadow fleet, days ahead of EU ban</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月7日 23:35 UTC</span></div><div class="art-body"><ul>
+<li><strong>主題</strong>: ベルギーの港湾が、EUによる禁止措置の直前であるにもかかわらず、ロシアの「影の船団（shadow fleet）」による液化天然ガス（LNG）の受け入れを再開したことについて。</li>
+<li><strong>背景・文脈</strong>: ベルギーは2026年初頭までにロシア産LNGの輸入依存から脱却したとしていたが、11月にZeebrugge港での出荷が突如再開された。これはEU全体の対ロシア制裁やエネルギー政策の実効性に関わる問題である。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - ベルギーが2026年初頭に停止していたロシア産LNGの輸入を、11月にZeebrugge港で再開した。</p>
+<p>  - 今回の輸入は、ロシアの「影の船団」を利用して行われている。</p>
+<p>  - この動きは、数日後に迫ったEUによるロシア産LNGの輸入禁止措置の直前に発生している。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 欧州各国がロシアのエネルギー依存からの完全脱却を目指す中、制裁発動直前の駆け込み輸入や「影の船団」を通じた抜け穴の存在は、EUの対ロ制裁網の脆弱性と、エネルギー供給を巡る地政学的・経済的利益の複雑さを浮き彫りにしている。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/belgium-set-to-receive-lng-from-russian-shadow-fleet-days-ahead-of-eu-ban/" data-title="Belgium set to receive LNG from Russian shadow fleet, days ahead of EU ban" data-src="Kyiv Independent" data-date="2026-12-07"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/attacks-on-ukraines-warehouses-logistics-facilities-surge-in-2026-business-register-shows/" target="_blank">Attacks on Ukraine&#x27;s warehouses, logistics facilities surge in 2026, business register shows</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月7日 22:35 UTC</span></div><div class="art-body"><p>ご提示いただいた英語記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 2026年に入り、ウクライナにおける倉庫や物流施設への攻撃が急増していることについて。</li>
+<li><strong>背景・文脈</strong>: 企業被害を追跡するビジネス・レジスターのデータによると、ウクライナ国内でのインフラ破壊が前例のない規模に達しており、経済活動やサプライチェーンへの深刻な打撃が懸念されている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - 2026年、ウクライナ西部および中部において、ビジネス被害を記録するレジスターに56件のエントリが登録された。</p>
+<p>  - この件数は、過去3年間（2023年〜2025年）の合計値をすでに上回っている。</p>
+<p>  - ロシア軍による攻撃のターゲットが、前線周辺だけでなく、これまで比較的安全とされていた西部や中部の物流・保管拠点へとシフト・拡大していることを示している。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: ロシア軍が軍事拠点だけでなく、ウクライナの経済基盤や物資供給網（Logistics facilities）の破壊に注力することで、長期的な継戦能力を削ごうとしている戦略的変化を示唆している。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/attacks-on-ukraines-warehouses-logistics-facilities-surge-in-2026-business-register-shows/" data-title="Attacks on Ukraine&#x27;s warehouses, logistics facilities surge in 2026, business re" data-src="Kyiv Independent" data-date="2026-12-07"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
