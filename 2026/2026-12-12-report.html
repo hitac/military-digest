@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-12 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-12.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-12</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/" target="_blank">&#x27;As soon as they have peace, I&#x27;ll go&#x27; — Trump responds to Zelensky invitation to visit Ukraine</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月12日 22:36 UTC</span></div><div class="art-body"><p>ご提示いただいた記事情報に基づく日本語の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: ドナルド・トランプ（Donald Trump）氏が、ウクライナのVolodymyr Zelensky大統領からのウクライナ訪問の招待に対し、「平和が訪れ次第行く」と応じた件について。</li>
+<li><strong>背景・文脈</strong>: Zelensky大統領は、トランプ氏が主張する「24時間での戦争終結」の実行可能性を検証し、ウクライナ側の真の意向や和平への願望を直接確認してもらうため、同氏をウクライナに招待していた。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - Zelensky大統領は、トランプ氏が自らの目で現状を確かめ、ウクライナ国民の真の思いを聞くために訪問することを求めていた。</p>
+<p>  - これに対しトランプ氏は、ウクライナ訪問の招待を受け入れたものの、「平和が訪れ次第（&#x27;As soon as they have peace, I&#x27;ll go&#x27;）」という条件をつけた。</p>
+<p>  - トランプ氏はこれまで、自身が大統領に復帰すればロシアとウクライナの戦争を極めて短期間で終結させられると繰り返し主張している。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 米国大統領選挙の行方がウクライナへの軍事支援や米国の関与の継続性を左右する中、トランプ氏の対応は、将来の米政権下での和平交渉の枠組みやウクライナ政策の不確実性を浮き彫りにしている。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/" data-title="&#x27;As soon as they have peace, I&#x27;ll go&#x27; — Trump responds to Zelensky invitation to" data-src="Kyiv Independent" data-date="2026-12-12"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/" target="_blank">Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月12日 20:09 UTC</span></div><div class="art-body"><p>ご提示いただいた記事に基づく要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: ウクライナ軍参謀本部による、過去1週間でのロシア軍ドローン（UAV）の迎撃・制圧数の発表について。</li>
+<li><strong>背景・文脈</strong>: ロシア軍は民間インフラや住宅街を標的とした大規模なUAV攻撃を継続しており、ウクライナの防空能力と電子戦（EW）の有効性が試される局面が続いている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - ウクライナ軍参謀本部は、過去1週間で8,000機以上のロシア軍UAVを破壊または制圧したと発表した。</p>
+<p>  - 同期間中、ロシア軍は住宅、企業、エネルギーインフラ、幼稚園などを標的に計1,738機のUAVを発射した。</p>
+<p>  - 撃墜数・制圧数が発射数を大幅に上回っている背景には、物理的な迎撃だけでなく、電子戦システムによる無力化（suppressed）が含まれていることが示唆される。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 膨物な数のUAVが投入される非対称戦において、ウクライナ軍が迎撃と電波妨害等の対抗手段を組み合わせ、一定の防御効率を維持していることを示している。一方で、ロシア軍によるインフラや民間施設への執拗な空爆は、長期化する消耗戦の過酷さを物語っている。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/" data-title="Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Sta" data-src="Kyiv Independent" data-date="2026-12-12"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/" target="_blank">Ukraine makes record EU progress but anti-corruption reforms still lag</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月12日 18:31 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 欧州委員会による最新の進捗報告書に基づき、ウクライナのEU加盟準備における過去最大の進展と、依然として残る汚職対策の課題について報じている。</li>
+<li><strong>背景・文脈</strong>: ウクライナのEU加盟プロセスにおいて「Fundamentals」クラスターの進捗が評価される一方で、改革の成果を制度的に守る法整備の遅れが、EUとウクライナ双方にとって将来の不可逆性を左右する重要な焦点となっている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - 欧州委員会の最新報告書で、ウクライナのEU加盟に向けた準備状況が過去最大規模で向上したことが記録された。</p>
+<p>  - 汚職対策機関自体は具体的な成果を上げているものの、その成果を保護するための法的枠組みの採択が遅れている。</p>
+<p>  - 法整備の遅れという「ギャップ」を解消できるかどうかが、これまでの改革の成果が取り返しのつかないもの（不可逆的）になるかを決める鍵となる。</p>
+<p>  - EU側もウクライナへの投資を行っており、この法制化の行方は欧州全体にとっても重大な関心事である。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: ウクライナのEU統合プロセスにおける統治機構の透明性と法治国家の確立は、西側の長期的な支援継続と信頼性を担保する上で極めて重要であり、ロシアとの長期的な地政学的パワーバランスに影響を与える。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/" data-title="Ukraine makes record EU progress but anti-corruption reforms still lag" data-src="Kyiv Independent" data-date="2026-12-12"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
