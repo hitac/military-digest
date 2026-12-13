@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-13 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-13.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-13</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/" target="_blank">Russia&#x27;s Lavrov arrives in Miami ahead of G20 summit</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月13日 23:42 UTC</span></div><div class="art-body"><p>ご依頼のあった軍事・安全保障に関する英語記事の日本語要約は以下の通りです。</p>
+<br>
+<p>---</p>
+<br>
+<ul>
+<li><strong>主題</strong>: G20サミットへのロシア代表団の派遣およびLavrov外相のMiami到着について。</li>
+<li><strong>背景・文脈</strong>: ウクライナ侵攻以降、ロシアの要人が国際的な多国間外交の場に姿を現すことが注目される中、G20サミットにおけるロシアの関与形態が地政学的な焦点となっている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - LavrovがG20サミットのロシア対面代表団を率いるためMiamiに到着した。</p>
+<p>  - Putinはサミットにオンライン（バーチャル）形式で参加する予定である。</p>
+<p>  - ウクライナは、本サミットいかなる形式においても招待されていない。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: Putinの対面参加回避とLavrovの派遣は、国際社会における孤立を緩和しつつも安全・外交リスクを管理するロシアの折衷的な姿勢を示している。また、ウクライナが排除されたことは、G20枠組みにおけるロシアへの配慮と西側諸国との妥協の現れである。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/" data-title="Russia&#x27;s Lavrov arrives in Miami ahead of G20 summit" data-src="Kyiv Independent" data-date="2026-12-13"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/" target="_blank">Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月13日 22:48 UTC</span></div><div class="art-body"><p>ご提示いただいた英語記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: Voronezh Oblastにあるロシアの化学工場「Voronezhsintezkauchuk」がドローン攻撃を受け、火災が発生した。</li>
+<li><strong>背景・文脈</strong>: この工場は軍事生産と深く結びついており、ウクライナ側によるロシアの軍需インフラに対する継続的な攻撃の一環として位置づけられる。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - Voronezh Oblastの化学工場「Voronezhsintezkauchuk」でドローン攻撃に伴う火災が発生したとメディアが報じた。</p>
+<p>  - 同工場はロシアの防衛生産に関係している。</p>
+<p>  - 主な供給物には、軍用機の部品用材料や弾道ミサイル用の推進薬が含まれる。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: ロシア国内の軍需サプライチェーンに直結する重要施設が攻撃を受けたことで、ウクライナの長距離ドローン攻撃能力の有効性と、ロシアの防空体制の脆弱性が改めて示された。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/" data-title="Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, med" data-src="Kyiv Independent" data-date="2026-12-13"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/3-ukrainians-on-board-bus-that-suffered-deadly-crash-in-germany-officials-say/" target="_blank">3 Ukrainians on board bus that suffered deadly crash in Germany, officials say</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月13日 21:36 UTC</span></div><div class="art-body"><p>ご提示いただいた英語記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: ドイツで発生したバスの致命的な事故にウクライナ国民が巻き込まれた件について。</li>
+<li><strong>背景・文脈</strong>: ウクライナ侵攻以降、多くのウクライナ人が難民や避難民として欧州諸国に移動・滞在しており、EU域内での移動や安全確保が重要な課題となっている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - ドイツで発生したバスの事故により、少なくとも2人が死亡、妊娠中の女性を含む27人が負傷した。</p>
+<p>  - 事故を起こしたバスには3人のウクライナ人が乗車していた。</p>
+<p>  - 現時点では、被災したウクライナ国籍者の容体に関する情報は公開されていない。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 本件は直接的な軍事衝突ではないものの、戦争避難民の欧州域内での移動に伴う安全管理や、支援国であるドイツとウクライナ間の人道的な関わりを示す事例といえる。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/3-ukrainians-on-board-bus-that-suffered-deadly-crash-in-germany-officials-say/" data-title="3 Ukrainians on board bus that suffered deadly crash in Germany, officials say" data-src="Kyiv Independent" data-date="2026-12-13"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
