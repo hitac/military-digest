@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-19 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-19.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-19</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/" target="_blank">Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月19日 23:50 UTC</span></div><div class="art-body"><p>ご提示いただいた記事情報に基づき、指定された形式で日本語の要約を作成しました。</p>
+<br>
+<p>---</p>
+<br>
+<ul>
+<li><strong>主題</strong>: ウクライナ人権監視官（Ombudsman）が、ロシアに拘束されている約2,000人のウクライナ人民間人の送還を求めている件について。</li>
+<li><strong>背景・文脈</strong>: ロシアによるウクライナ侵攻以降、多数の民間人がロシア側に拘束されているが、軍人捕虜とは異なり、国際法や既存の捕虜交換の枠組みをそのまま適用することが極めて困難な状況にある。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - Dmytro Lubinets人権監視官によれば、ロシア側には約2,000人のウクライナ人民間人が不当に拘束されている。</p>
+<p>  - 法的な観点から、民間人は「捕虜交換（prisoner exchanges）」の枠組みを用いて送還することが不可能であると説明されている。</p>
+<p>  - 民間人の解放には、通常の軍人交換とは異なる特別な法的メカニズムや国際的な介入が必要とされる。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 人質・抑留された民間人の問題は、人道的な危機であると同時に、和平交渉や捕虜交換プロセスにおける複雑な法的・政治的障壁となっており、ロシアの人権侵害に対する国際社会の継続的な圧力が不可欠であることを示している。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraine-wants-to-return-2-000-civilians-imprisoned-by-russia-ombudsman-says/" data-title="Ukraine wants to return 2,000 civilians imprisoned by Russia, ombudsman says" data-src="Kyiv Independent" data-date="2026-12-19"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/" target="_blank">A warning from tomorrow</a></div><div class="art-meta"><span>Defense One</span><span>📅 2026年12月19日 15:56 UTC</span></div><div class="art-body"><p>ご提示いただいた記事概要に基づき、指定のフォーマットで日本語の要約を作成しました。</p>
+<br>
+<p>---</p>
+<br>
+<ul>
+<li><strong>主題</strong>: Fictional Intelligenceコラムを通じ、首都を襲った壊滅的なサイバー攻撃の脅威と影響を検証している。</li>
+<li><strong>背景・文脈</strong>: デジタル化が進む現代において、国家の心臓部である首都を標的としたサイバー攻撃は、国家安全保障上の極めて重大な脆弱性となっているため、未来の危機を想定した警鐘が必要とされる。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - 国家の首都に対する前例のない規模の壊滅的なサイバー攻撃の想定。</p>
+<p>  - 重要インフラや政府の指揮統制機能に対するサイバー侵害の深刻なリスク。</p>
+<p>  - 仮想的な未来の攻撃事例を通じた、防衛・セキュリティ上の教訓の提示。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 従来の物理的な戦場だけでなく、サイバー空間における致命的な攻撃が国家機能を麻痺させる可能性を示しており、強靭なサイバー防御体制の構築が喫緊の地政学的課題であることを示唆している。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/" data-title="A warning from tomorrow" data-src="Defense One" data-date="2026-12-19"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/" target="_blank">Fire breaks out at major aviation, defense company in France</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月19日 21:30 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: フランスの大手航空宇宙・防衛企業 Safran の施設で火災が発生した件について。</li>
+<li><strong>背景・文脈</strong>: Safran は防衛・航空分野の重要企業であり、欧州の安全保障や軍需生産体制において高いリスク管理が求められる中でのインシデントとなった。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - 12月19日の午前、フランス・Molsheimにある Safran の高リスク産業施設で火災が発生した。</p>
+<p>  - 出火当時、施設は稼働していたが、火災はすでに鎮火（contained）されている。</p>
+<p>  - 現在、当局および関係機関によって出火原因の調査が進められている。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 欧州の主要な防衛関連施設における事故やインシデントは、ウクライナ支援を背景とする軍需生産の継続性や、重要インフラのセキュリティに対する懸念を喚起する要因となり得る。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/" data-title="Fire breaks out at major aviation, defense company in France" data-src="Kyiv Independent" data-date="2026-12-19"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
