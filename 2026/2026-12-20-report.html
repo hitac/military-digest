@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-20 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-20.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-20</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/" target="_blank">Canada to provide $3.15 billion to help support Ukraine&#x27;s 2027 budget, Zelensky says</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月20日 23:47 UTC</span></div><div class="art-body"><p>ご提示いただいた英語記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: カナダがUkraineの2027年予算支援として31億5千万ドルを提供すること、およびEUによる追加の財政支援の実施について。</li>
+<li><strong>背景・文脈</strong>: 長期化する侵攻に対し、Ukraineは防衛費や国家機能を維持するための巨額の外部資金を必要としており、西側諸国による複数年にわたる財政支援の確約が極めて重要となっている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - カナダがUkraineの2027年予算を支援するため、31億5千万ドルを提供するとVolodymyr Zelenskyy大統領が発表した。</p>
+<p>  - 同時に、欧州連合（EU）が2026年末までにさらに98億5千万ユーロ（約105億ドル）をUkraineに支給する予定であることも明らかにされた。</p>
+<p>  - これらの財政支援は、戦争によって打撃を受けたUkraineの国家財政および経済の安定を直接的に支えるものである。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 西側諸国による継続的な巨額の財政支援は、Ukraineの継戦能力を担保するだけでなく、長期化する消耗戦においてロシアの経済的・政治的持久力を上回るための重要な地政学的シグナルとなる。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/" data-title="Canada to provide $3.15 billion to help support Ukraine&#x27;s 2027 budget, Zelensky " data-src="Kyiv Independent" data-date="2026-12-20"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/" target="_blank">U.S. Senate fails to pass national defense bill, stalling Ukraine funding</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月20日 22:48 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 米上院が国家国防権限法（NDAA）案の可決に失敗し、Ukraineへの資金拠出が停滞している件について。</li>
+<li><strong>背景・文脈</strong>: 米国のウクライナ支援の継続と、ウクライナ軍の防衛能力維持を巡る米国内の政治的動向を示す重要なトピックである。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - 米上院の2027年NDAA案において、議員らがUkraine Security Initiativeを延長・増額した。</p>
+<p>  - 同イニシアチブは、ウクライナの主権と領土保全を守る能力の構築を目的としている。</p>
+<p>  - キエフ（Kyiv）向けの武器、装備品、訓練、軍事支援の調達費として、米国の防衛産業向けに最大7億2,680万ユーロ（7億5,000万米ドル）が承認された。</p>
+<p>  - しかし、上院全体としての国防法案の可決が失敗したことにより、関連するウクライナ支援の資金も停滞する事態となっている。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 米国内の政治的要因による支援の遅延は、長期化する戦争においてウクライナの継戦能力や装備・物資の補給計画に直接的な悪影響を及ぼす恐れがある。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/" data-title="U.S. Senate fails to pass national defense bill, stalling Ukraine funding" data-src="Kyiv Independent" data-date="2026-12-20"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/" target="_blank">Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月20日 20:29 UTC</span></div><div class="art-body"><p>ご提示いただいた英語記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 12月19日から20日にかけてのウクライナ戦争における、クリミア大橋への攻撃やロシアの動員状況など主要な戦況・安全保障上の動向。</li>
+<li><strong>背景・文脈</strong>: ウクライナ軍が占領下にあるクリミア半島へのインフラ攻撃やロシア軍の動員計画への対抗を進める中、黒海地域やウクライナ国内で新たな軍事衝突や治安事案が発生している。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - ウクライナは夜間攻撃により、占領下のクリミア半島（Crimean Peninsula）にある<strong>Crimean Bridge</strong>の鉄道線を破壊したと主張し、半島では大規模な停電が発生した。</p>
+<p>  - ウクライナのドローン部隊の司令官によれば、ロシアでは「隠された」強制動員がすでに進行中であり、2027年には月間損失数が10万人に達する可能性があると指摘されている。</p>
+<p>  - ウクライナ保安庁（<strong>SBU</strong>）は、キーウ（Kyiv）で軍人3人が死亡した自動車爆弾テロ事件の容疑者を特定し、正式に訴追した。</p>
+<p>  - ルーマニアの<strong>F-16</strong>戦闘機パイロットが、黒海（Black Sea）上空でドローンを撃墜した。</p>
+<p>  - ウクライナ軍のドローン部隊司令官マジャル（Magyar）氏が、新たな作戦「Operation Griffin&#x27;s Claws」を明らかにした。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: クリミア大橋の鉄道線に対する攻撃成功の主張は、ロシアの補給線を寸断する戦略的意図を示している。また、ルーマニア空軍によるドローン撃墜は、戦争が周辺のNATO加盟国領域へ波及するリスクが依然として高いことを示唆している。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/" data-title="Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in ov" data-src="Kyiv Independent" data-date="2026-12-20"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
