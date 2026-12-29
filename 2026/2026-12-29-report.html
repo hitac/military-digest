@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>戦場レポート 2026-12-29 | 軍事ダイジェスト</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f2f5;--white:#fff;--red:#c62828;--blue:#1565c0;--text:#1a1a1a;--muted:#6c757d;--border:#e0e4e8;--r:8px;--sh:0 1px 3px rgba(0,0,0,.08);--shm:0 4px 12px rgba(0,0,0,.12)}
+body{font-family:'Segoe UI',Meiryo,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+#hd{background:var(--white);border-bottom:1px solid var(--border);height:52px;padding:0 20px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:100;box-shadow:var(--sh)}
+.logo{font-weight:700;font-size:.85em;color:var(--red);white-space:nowrap}
+#hd nav{margin-left:auto;display:flex;gap:6px}
+.nb{font-size:.78em;color:var(--blue);text-decoration:none;border:1px solid #bbdefb;padding:4px 12px;border-radius:20px;background:#e3f2fd;white-space:nowrap;transition:background .15s}
+.nb:hover{background:#bbdefb}
+.hero{background:linear-gradient(135deg,#1565c0 0%,#1976d2 60%,#42a5f5 100%);color:#fff;padding:28px 20px}
+.hero-in{max-width:860px;margin:0 auto}
+.hero-date{display:inline-block;background:rgba(255,255,255,.2);font-size:.78em;font-weight:700;padding:3px 12px;border-radius:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.35)}
+.hero h1{font-size:1.5em;margin-bottom:10px;font-weight:800}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.stat{font-size:.82em;opacity:.92;display:flex;align-items:center;gap:5px}
+.stat strong{font-weight:700}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+.sec{margin-bottom:36px}
+.sec-hd{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.sec-hd h2{font-size:1em;font-weight:700}
+.vgrid{display:grid;gap:8px}
+.vc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;display:flex;gap:10px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;box-shadow:var(--sh)}
+.vc:hover{border-color:#90caf9;box-shadow:var(--shm)}
+.vc-ico{font-size:1.3em;flex-shrink:0;margin-top:1px}
+.vc-body{flex:1;min-width:0}
+.vc-ja{font-size:.87em;font-weight:600;margin-bottom:2px;line-height:1.4}
+.vc-en{font-size:.72em;color:var(--muted);margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-foot{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.badge{font-size:.68em;padding:1px 7px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--bg)}
+.pub{font-size:.68em;color:var(--muted)}
+details.digest-wrap{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+details.digest-wrap summary{cursor:pointer;padding:14px 18px;font-size:.88em;font-weight:700;color:var(--blue);list-style:none;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border);user-select:none}
+details.digest-wrap summary::after{content:'▼';font-size:.7em;margin-left:auto;color:var(--muted);transition:transform .2s}
+details.digest-wrap[open] summary::after{transform:rotate(-180deg)}
+.digest{padding:16px 20px}
+.digest h2{font-size:.93em;color:var(--blue);margin:18px 0 6px;padding-left:8px;border-left:3px solid var(--blue)}
+.digest h3{font-size:.85em;color:#1976d2;margin:12px 0 4px;padding-left:8px}
+.digest p,.digest li{font-size:.87em;line-height:1.65}
+.digest ul{padding-left:1.4em;margin:5px 0}
+.digest li{margin:4px 0}
+.digest strong{font-weight:700}
+.art{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;margin-bottom:12px;box-shadow:var(--sh)}
+.art-ttl{font-size:.95em;font-weight:700;margin-bottom:6px;line-height:1.4}
+.art-ttl a{color:var(--blue);text-decoration:none}
+.art-ttl a:hover{text-decoration:underline}
+.art-meta{font-size:.75em;color:var(--muted);margin-bottom:12px;display:flex;gap:10px;flex-wrap:wrap}
+.art-body h2{font-size:.87em;color:var(--blue);margin:12px 0 4px;padding-left:6px;border-left:2px solid #90caf9}
+.art-body h3{font-size:.83em;color:#1976d2;margin:10px 0 3px}
+.art-body p,.art-body li{font-size:.85em;line-height:1.6}
+.art-body ul{padding-left:1.4em;margin:4px 0}
+.art-body li{margin:3px 0}
+.art-body strong{font-weight:700}
+.stars{display:inline-flex;gap:2px;cursor:pointer;user-select:none;margin-top:6px}
+.star{font-size:1em;color:#d1d5db;transition:color .1s;padding:0 1px;line-height:1}
+.star.on{color:#f59e0b}
+.exp-btn{cursor:pointer;font:inherit;background:#fff8e1;border-color:#ffe082;color:#f57f17}
+.exp-btn:hover{background:#fff3cd}
+.art-ft{padding:8px 0 0;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+<div id="hd">
+  <span class="logo">🌍 軍事ダイジェスト</span>
+  <nav>
+    <a class="nb" href="2026-12-29.html">🗺 地図で見る</a>
+    <a class="nb" href="../index.html">📋 バックナンバー</a>
+    <button class="nb exp-btn" onclick="exportRatings()">⭐ 評価エクスポート</button>
+  </nav>
+</div>
+<div class="hero">
+  <div class="hero-in">
+    <div class="hero-date">📅 2026-12-29</div>
+    <h1>戦場動画ダイジェスト</h1>
+    <div class="hero-stats">
+      <div class="stat">🎬 動画投稿 <strong>0 件</strong></div>
+      <div class="stat">📰 分析記事 <strong>3 件</strong></div>
+    </div>
+  </div>
+</div>
+<main>
+  <div class="sec">
+    <div class="sec-hd"><span>🎬</span><h2>動画リスト（0 件）</h2></div>
+    <div class="vgrid"></div>
+  </div>
+  
+  <div class="sec"><div class="sec-hd"><span>📰</span><h2>軍事分析・ニュース</h2></div><div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/" target="_blank">Ukraine&#x27;s European allies donate locomotives as Russia targets railway infrastructure</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月29日 23:08 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: ロシア軍によるウクライナの鉄道インフラ攻撃が続く中、欧州各国がウクライナに対し機関車を寄贈した。</li>
+<li><strong>背景・文脈</strong>: ウクライナの鉄道網は兵員・物資の輸送や民間人の避難において戦略的生命線である一方、ロシア軍による継続的な標的となっている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - Czechia、Estonia、Swedenの各国が、ウクライナに対して機関車を寄贈することを12月29日にそれぞれ発表した。</p>
+<p>  - 寄贈の発表は、Serhii Koretskyi首相（※注）、Estonian Prime Minister Kristen Michal、およびSwedenのEmbassy in Ukraineによって個別に行われた。</p>
+<p>  - この支援は、ロシアの攻撃によって深刻な被害を受けているウクライナの鉄道輸送能力の維持・復旧を直接的に支えるものである。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 鉄道インフラの維持は継戦能力に直結しており、今回の欧州各国による物資・インフラ支援は、軍事支援の枠を超えた持続的なウクライナ後方支援の重要性を示している。</li>
+</ul>
+<br>
+<p><em>(※注：原文の記述に基づきSerhii Koretskyi氏を首相として記載)</em></p></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/" data-title="Ukraine&#x27;s European allies donate locomotives as Russia targets railway infrastru" data-src="Kyiv Independent" data-date="2026-12-29"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/" target="_blank">Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine&#x27;s drone forces commander says</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月29日 20:54 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 12月29日時点におけるウクライナ戦争の最新動向と、プーチン大統領の戦争継続意図に関するウクライナ軍高官の発言について。</li>
+<li><strong>背景・文脈</strong>: 長期化する戦争の終結見通しが立たない中、ドローン戦の重要性や捕虜交換、ロシア占領地からの住民送還などの人道・外交・軍事面での動きが交錯している。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - ウクライナのDrone forces（無人システム軍）司令官は、ロシアのプーチン大統領が今後2年間にわたり戦争を終結させる意図を持っていないと指摘。</p>
+<p>  - トランプ米次期大統領によると、年末にウクライナとロシアの間で1,400人のPOW（捕虜）交換が実施される予定。</p>
+<p>  - ロシア占領地域からウクライナ側へ子供やティーンエイジャー25名が帰還し、「最悪の時期は過ぎ去った」と評価されている。</p>
+<p>  - ルーマニアがPURL（NATOのウクライナ向け優先無人兵器購入・物流）メカニズムを通じ、米国製兵器の調達に6,000万ドルを拠出。</p>
+<p>  - ロシアの元副国防相が新たな収賄罪の有罪判決を受け、刑期が13年半に延長された。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: ロシアの長期継戦意思が示される一方で、ウクライナ側はドローン戦力を軸とした抗戦構想を維持しつつ、国際的な軍事支援や捕虜交換を通じて持続的な戦力・人道基盤の確保を図っている。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/" data-title="Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukrain" data-src="Kyiv Independent" data-date="2026-12-29"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+<div class="art"><div class="art-ttl"><a href="https://kyivindependent.com/the-specter-of-revolt-is-haunting-the-worlds-old-guard/" target="_blank">The specter of revolt is haunting the world&#x27;s old guard</a></div><div class="art-meta"><span>Kyiv Independent</span><span>📅 2026年12月29日 20:24 UTC</span></div><div class="art-body"><p>ご提示いただいた記事の要約は以下の通りです。</p>
+<br>
+<ul>
+<li><strong>主題</strong>: 世界各地で若者主導の大規模な反体制・抗議運動（Youthquake）が激化しており、旧来の政治体制を揺るがしている現状について。</li>
+<li><strong>背景・文脈</strong>: Belgrad, Paris, Tirana, New Delhiなどの都市で、教育改革や長期政権の退陣を求める若者たちの抗議活動が成功を収めており、その波及効果が注目されている。</li>
+<li><strong>主要な内容</strong>:</li>
+</ul>
+<p>  - フランスやインドでは、教育改革や投資を求める若者による抗議活動が発生した。</p>
+<p>  - アルバニアやセルビアでは、若者・学生層の主導により長期政権の指導者に対する退陣要求が成功を収めた（セルビアでは Aleksandar Vucic 政権が追放された）。</p>
+<p>  - この「Youthquake（若者による政治的地殻変動）」は2024年以前から始まっており、現在も世界規模で拡大している。</p>
+<p>  - 次の波及先として Belarus や Iran、さらには China や Russia の動向が注視されている。</p>
+<ul>
+<li><strong>軍事的・地政学的意義</strong>: 権威主義体制や旧来の指導部にとって、国内の若年層による組織的な抗議運動は最大の内部脅威となりつつあり、将来的な国家の安定や地政学的パワーバランスを大きく変える潜在的なリスクをはらんでいる。</li>
+</ul></div><div class="art-ft"><div class="stars" data-url="https://kyivindependent.com/the-specter-of-revolt-is-haunting-the-worlds-old-guard/" data-title="The specter of revolt is haunting the world&#x27;s old guard" data-src="Kyiv Independent" data-date="2026-12-29"><span class="star" data-n="1">★</span><span class="star" data-n="2">★</span><span class="star" data-n="3">★</span><span class="star" data-n="4">★</span><span class="star" data-n="5">★</span></div></div></div>
+</div>
+</main>
+<script>
+const _RK='digest_ratings';
+function _lr(){try{return JSON.parse(localStorage.getItem(_RK)||'{}')}catch(e){return{}}}
+function _sv(url,r,t,s,d){const m=_lr();if(r===0)delete m[url];else m[url]={rating:r,title:(t||'').substring(0,80),source:s,date:d};localStorage.setItem(_RK,JSON.stringify(m))}
+function _us(el,n){el.querySelectorAll('.star').forEach(s=>{s.classList.toggle('on',parseInt(s.dataset.n)<=n)})}
+function initStars(){
+  const m=_lr();
+  document.querySelectorAll('.stars').forEach(el=>{
+    const url=el.dataset.url;
+    if(m[url])_us(el,m[url].rating);
+    el.addEventListener('mouseleave',()=>_us(el,(m[url]||{}).rating||0));
+    el.querySelectorAll('.star').forEach(s=>{
+      const n=parseInt(s.dataset.n);
+      s.addEventListener('mouseenter',()=>_us(el,n));
+      s.addEventListener('click',e=>{
+        e.preventDefault();e.stopPropagation();
+        const cur=(m[url]||{}).rating||0,nr=cur===n?0:n;
+        _sv(url,nr,el.dataset.title,el.dataset.src,el.dataset.date);
+        if(nr)m[url]={rating:nr};else delete m[url];
+        _us(el,nr);
+      });
+    });
+  });
+}
+function exportRatings(){
+  const m=_lr(),cnt=Object.keys(m).length;
+  if(!cnt){alert('評価データがありません。★を付けてからエクスポートしてください。');return;}
+  const blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});
+  const u=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=u;a.download='ratings.json';document.body.appendChild(a);a.click();
+  document.body.removeChild(a);URL.revokeObjectURL(u);
+  alert(cnt+'件の評価をエクスポートしました。scripts/ratings.json として保存してください。');
+}
+document.addEventListener('DOMContentLoaded',initStars);
+</script>
+</body>
+</html>
